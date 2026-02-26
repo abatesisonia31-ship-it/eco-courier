@@ -1,0 +1,121 @@
+/* BODY & BACKGROUND IMAGE */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+
+    background-image: url("van.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* DARK OVERLAY SO TEXT IS READABLE */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+}
+
+/* HEADER */
+header {
+    background-color: rgba(0, 128, 0, 0.9);
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: lightgreen;
+}
+
+/* MAIN CONTENT BOX */
+main {
+    background-color: rgba(255, 255, 255, 0.9);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 40px;
+}
+
+/* FEATURES CARDS */
+.features {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 10px;
+    width: 250px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+/* FORM */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/* BUTTON */
+button {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 10px;
+    color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 80%;
+    }
+}
